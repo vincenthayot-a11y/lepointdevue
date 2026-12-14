@@ -194,6 +194,9 @@ figcaption{font-size:.9375rem;color:var(--gris);margin-top:10px}
 .formule .tete{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;padding-bottom:18px;border-bottom:2px solid var(--vert)}
 .formule h3{font-size:clamp(1.7rem,3vw,2.1rem)}
 .formule .tete p{font-weight:700}
+.formule .trio{font:400 clamp(1.5rem,3.4vw,2.3rem)/1.1 var(--serif);margin:6px 0 4px;color:var(--profond)}.formule .trio span{color:var(--vert);margin:0 .2em;font-size:.8em}.formule .sous{font-weight:400!important;color:var(--profond);opacity:.85;margin:0}
+.formule .etape{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;font-size:1.05rem;text-transform:none;letter-spacing:0;font-weight:700;color:var(--profond)}.formule .etape b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--vert);color:#fff;font:400 1.05rem/1 var(--serif);flex:none}.formule .etape em{font-style:normal;font-weight:400;opacity:.8}
+@media (max-width:560px){.formule .etape em{flex-basis:100%;padding-left:40px;margin-top:-4px}}
 .formule .bloc{padding:18px 0;border-bottom:1px solid rgba(6,98,45,.35)}
 .formule .bloc:last-of-type{border-bottom:0}
 .formule .sur{margin-bottom:4px}
@@ -551,13 +554,13 @@ section[id]{scroll-margin-top:110px}
       <div class="panel" role="tabpanel" id="pn-formules" aria-labelledby="tb-formules" tabindex="0">
         <div class="panel-grid">
           <div class="formule">
-            <div class="tete"><h3>Our set menus</h3><p>Starter + main + dessert</p></div>
+            <div class="tete" style="display:block"><h3>Our set menus</h3><p class="trio">Starter <span>+</span> Main <span>+</span> Dessert</p><p class="sous">The price shown covers all three: €26 to €40 depending on the main course.</p></div>
             <div class="bloc">
-              <span class="sur">Choice of starter</span>
+              <span class="sur etape"><b>1</b>Choice of starter</span>
               <p>5 accras de morue (salt cod fritters) and a selection of crudités, or poisson à la tahitienne (raw fish in coconut-lime) and a selection of crudités.</p>
             </div>
             <div class="bloc">
-              <span class="sur">Choice of main</span>
+              <span class="sur etape"><b>2</b>Choice of main <em>— its price is the price of the set menu</em></span>
               <div class="l"><div class="r"><span class="n">Colombo</span><span class="d"></span><span class="p">26 €</span></div><p class="x">Colombo de poulet (chicken in colombo spices)</p></div>
               <div class="l"><div class="r"><span class="n">Choice of fish</span><span class="d"></span><span class="p">30 €</span></div><p class="x">Whole grilled vivaneau (red snapper) with sauce chien, or grilled fillet of daurade coryphène (mahi-mahi)</p></div>
               <div class="l"><div class="r"><span class="n">Rooster</span><span class="d"></span><span class="p">33 €</span></div><p class="x">Rooster with aged rum and pineapple</p></div>
@@ -566,7 +569,7 @@ section[id]{scroll-margin-top:110px}
               <div class="l"><div class="r"><span class="n">Découverte — “Chef’s choice”</span><span class="d"></span><span class="p">40 €</span></div><p class="x">Écrevisses in sauce, chatrou and grilled daurade</p></div>
             </div>
             <div class="bloc">
-              <span class="sur">Choice of dessert</span>
+              <span class="sur etape"><b>3</b>Choice of dessert</span>
               <p>Blanc-manger coco, coconut flan, panna cotta, 2 scoops of ice cream or sorbet, or coffee or tea.</p>
             </div>
             <p class="pied">All dishes are served with Creole rice and local vegetables, red beans or lentils depending on the day, and the gratin or mash of the day.</p>
