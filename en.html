@@ -160,6 +160,7 @@ figcaption{font-size:.9375rem;color:var(--gris);margin-top:10px}
 /* La carte */
 .tabs{position:relative;display:flex;gap:4px;border-bottom:1px solid var(--filet);overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--gutter)*-1);padding:0 var(--gutter)}
 .tabs::-webkit-scrollbar{display:none}
+@media (max-width:560px){.tabs{flex-wrap:wrap;overflow:visible;gap:0 4px}.tab{padding:12px 12px 13px;font-size:1rem}}
 .tab{flex:0 0 auto;appearance:none;border:0;background:none;padding:14px 16px 16px;font:600 1.0625rem/1 var(--sans);color:var(--gris);cursor:pointer;border-radius:6px 6px 0 0;transition:color .2s}
 .tab:hover{color:var(--profond)}
 .tab[aria-selected="true"]{color:var(--vert)}
@@ -329,6 +330,7 @@ section[id]{scroll-margin-top:110px}
 #accueil.page{padding-top:0;padding-bottom:0}
 .ihero{position:relative;min-height:max(520px,calc(100svh - var(--hh)));display:grid;align-items:end;overflow:hidden;color:var(--blanc);background:var(--profond)}
 .ihero{margin-top:-20px}
+.ihero .preuve{margin-top:16px;font-size:.95rem;color:#fff;opacity:.95}.ihero .preuve .etoiles{color:var(--jaune);letter-spacing:.05em;margin-right:4px}.ihero .preuve .sep{margin:0 .35em;opacity:.7}
 @media (max-width:760px){.ihero{margin-top:-16px}}
 .ihero-media{position:absolute;inset:0}
 .ihero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
@@ -442,6 +444,7 @@ section[id]{scroll-margin-top:110px}
           <a class="btn btn-jaune to-tel" href="#infos">Book by phone</a>
           <a class="btn btn-ligne" href="#carte">See the menu</a>
         </div>
+        <p class="preuve"><span class="etoiles" aria-hidden="true">★★★★★</span> 4.6/5 on Google, 1,600+ reviews <span class="sep">·</span> Gault &amp; Millau 2018 and 2020</p>
         <p class="hint" aria-hidden="true">Scroll</p>
       </div>
     </div>
@@ -1005,5 +1008,6 @@ section[id]{scroll-margin-top:110px}
 </script>
 
 <script>(function(){if(window.matchMedia&&window.matchMedia('(max-width:760px)').matches){[].forEach.call(document.querySelectorAll('a.to-tel'),function(a){a.setAttribute('href','tel:+596696939431')})}})();</script>
+<script>(function(){var l=document.querySelector('a.lang');if(!l)return;function u(){var h=location.hash;if(h&&h!=='#accueil')l.setAttribute('href',l.getAttribute('href').split('#')[0]+h)}u();addEventListener('hashchange',u)})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "10aa08864abb42d9bb078ebe44bb284d"}'></script><!-- End Cloudflare Web Analytics -->
 </html>
