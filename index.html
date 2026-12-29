@@ -230,6 +230,7 @@ figcaption{font-size:.9375rem;color:var(--gris);margin-top:10px}
 .resa{background:var(--creme);border:1px solid var(--filet);border-radius:6px;padding:clamp(24px,4vw,40px)}
 .tel{display:block;font:400 clamp(2rem,5vw,2.75rem)/1.1 var(--serif);color:var(--vert);margin:10px 0 6px;user-select:all;-webkit-user-select:all;letter-spacing:.01em}
 .resa .actions{margin-top:20px}
+.grp-cta{margin-top:18px}.grp-note{margin-top:8px;font-size:.95rem}
 .resa .grp{margin-top:22px;padding-top:18px;border-top:1px solid var(--filet)}
 .resa .grp h4{font:400 1.15rem/1.3 var(--serif);color:var(--vert);margin:0 0 6px}
 .resa .grp p{margin:0}
@@ -421,7 +422,7 @@ section[id]{scroll-margin-top:110px}
         <span class="nav-line" aria-hidden="true"></span>
       </nav>
       <a class="lang" href="en.html" hreflang="en" lang="en" title="English version">EN</a>
-      <a class="btn btn-jaune" href="#infos" data-resa>Réserver</a>
+      <a class="btn btn-jaune to-tel" href="#infos" data-resa>Réserver</a>
     </div>
   </div>
   <div class="frise" aria-hidden="true"></div>
@@ -437,7 +438,7 @@ section[id]{scroll-margin-top:110px}
         <h1 id="t-accueil" tabindex="-1">Un site, une table, une cuisine.</h1>
         <p class="lead">Une table créole les pieds dans l'herbe, face à l'Atlantique et au Pain de Sucre. Cuisine maison, assiettes généreuses, tous les midis.</p>
         <div class="actions">
-          <a class="btn btn-jaune" href="#infos">Réserver par téléphone</a>
+          <a class="btn btn-jaune to-tel" href="#infos">Réserver par téléphone</a>
           <a class="btn btn-ligne" href="#carte">Voir la carte</a>
         </div>
         <p class="hint" aria-hidden="true">Faites défiler</p>
@@ -529,7 +530,7 @@ section[id]{scroll-margin-top:110px}
       <h2>À tout à l'heure, à l'Anse Charpentier.</h2>
       <p>Tous les midis, de 12 h à 14 h 45. Pensez à réserver, même en semaine.</p>
       <div class="actions">
-        <a class="btn btn-jaune" href="#infos">Réserver par téléphone</a>
+        <a class="btn btn-jaune to-tel" href="#infos">Réserver par téléphone</a>
         <a class="btn btn-ligne" href="#groupes">Venir en groupe</a>
       </div>
     </div>
@@ -718,6 +719,8 @@ section[id]{scroll-margin-top:110px}
           <li>Associations et comités d'entreprise</li>
           <li>Groupes de visiteurs en excursion</li>
         </ul>
+        <div class="actions grp-cta"><a class="btn btn-jaune" href="mailto:restaurantlepointdevue@gmail.com?subject=Demande%20de%20devis%20groupe">Demander un devis par e-mail</a></div>
+        <p class="muted grp-note">À partir de 12 personnes, tarif particulier. Réponse rapide avec la date et le nombre de convives.</p>
       </div>
       <figure class="photo" style="margin:0;aspect-ratio:4/3"><picture><source type="image/webp" srcset="img/restaurant-salle-tables-dressees-640.webp 640w, img/restaurant-salle-tables-dressees-1000.webp 1000w" sizes="(max-width:760px) 100vw, 50vw"><img src="img/restaurant-salle-tables-dressees.jpg" alt="Le grand carbet, tables et chaises dressées pour un repas de groupe" width="1800" height="1350" loading="lazy"></picture></figure>
     </div>
@@ -810,7 +813,7 @@ section[id]{scroll-margin-top:110px}
 <div class="bandeau">
   <div class="wrap">
     <p><strong>Ouvert tous les midis, 12 h – 14 h 45</strong><br><span class="petit">Fermé le 25 décembre</span></p>
-    <p>Réservation vivement conseillée <span class="sep">·</span> <span style="white-space:nowrap">0696 93 94 31</span></p>
+    <p>Réservation vivement conseillée <span class="sep">·</span> <a href="tel:+596696939431" style="color:inherit;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:3px">0696 93 94 31</a></p>
   </div>
 </div>
 
@@ -999,5 +1002,6 @@ section[id]{scroll-margin-top:110px}
 })();
 </script>
 
+<script>(function(){if(window.matchMedia&&window.matchMedia('(max-width:760px)').matches){[].forEach.call(document.querySelectorAll('a.to-tel'),function(a){a.setAttribute('href','tel:+596696939431')})}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "10aa08864abb42d9bb078ebe44bb284d"}'></script><!-- End Cloudflare Web Analytics -->
 </html>

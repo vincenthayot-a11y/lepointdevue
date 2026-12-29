@@ -230,6 +230,7 @@ figcaption{font-size:.9375rem;color:var(--gris);margin-top:10px}
 .resa{background:var(--creme);border:1px solid var(--filet);border-radius:6px;padding:clamp(24px,4vw,40px)}
 .tel{display:block;font:400 clamp(2rem,5vw,2.75rem)/1.1 var(--serif);color:var(--vert);margin:10px 0 6px;user-select:all;-webkit-user-select:all;letter-spacing:.01em}
 .resa .actions{margin-top:20px}
+.grp-cta{margin-top:18px}.grp-note{margin-top:8px;font-size:.95rem}
 .resa .grp{margin-top:22px;padding-top:18px;border-top:1px solid var(--filet)}
 .resa .grp h4{font:400 1.15rem/1.3 var(--serif);color:var(--vert);margin:0 0 6px}
 .resa .grp p{margin:0}
@@ -421,7 +422,7 @@ section[id]{scroll-margin-top:110px}
         <span class="nav-line" aria-hidden="true"></span>
       </nav>
       <a class="lang" href="./" hreflang="fr" lang="fr" title="Version française">FR</a>
-      <a class="btn btn-jaune" href="#infos" data-resa>Book</a>
+      <a class="btn btn-jaune to-tel" href="#infos" data-resa>Book</a>
     </div>
   </div>
   <div class="frise" aria-hidden="true"></div>
@@ -437,7 +438,7 @@ section[id]{scroll-margin-top:110px}
         <h1 id="t-accueil" tabindex="-1">A place,<br>a table,<br>a cuisine.</h1>
         <p class="lead">A Creole table on the grass, facing the Atlantic and the Pain de Sucre. Home cooking, generous plates, every lunchtime.</p>
         <div class="actions">
-          <a class="btn btn-jaune" href="#infos">Book by phone</a>
+          <a class="btn btn-jaune to-tel" href="#infos">Book by phone</a>
           <a class="btn btn-ligne" href="#carte">See the menu</a>
         </div>
         <p class="hint" aria-hidden="true">Scroll</p>
@@ -529,7 +530,7 @@ section[id]{scroll-margin-top:110px}
       <h2>See you at Anse Charpentier.</h2>
       <p>Every lunchtime, 12:00 – 2:45 pm. Please book ahead, even on weekdays.</p>
       <div class="actions">
-        <a class="btn btn-jaune" href="#infos">Book by phone</a>
+        <a class="btn btn-jaune to-tel" href="#infos">Book by phone</a>
         <a class="btn btn-ligne" href="#groupes">Come as a group</a>
       </div>
     </div>
@@ -718,6 +719,8 @@ section[id]{scroll-margin-top:110px}
           <li>Associations and works councils</li>
           <li>Groups of visitors on excursions</li>
         </ul>
+        <div class="actions grp-cta"><a class="btn btn-jaune" href="mailto:restaurantlepointdevue@gmail.com?subject=Group%20booking%20quote">Request a quote by e-mail</a></div>
+        <p class="muted grp-note">For 12 people or more, special group rate. Quick reply with your date and number of guests.</p>
       </div>
       <figure class="photo" style="margin:0;aspect-ratio:4/3"><picture><source type="image/webp" srcset="img/restaurant-salle-tables-dressees-640.webp 640w, img/restaurant-salle-tables-dressees-1000.webp 1000w" sizes="(max-width:760px) 100vw, 50vw"><img src="img/restaurant-salle-tables-dressees.jpg" alt="The large carbet, tables and chairs set for a group lunch" width="1800" height="1350" loading="lazy"></picture></figure>
     </div>
@@ -810,7 +813,7 @@ section[id]{scroll-margin-top:110px}
 <div class="bandeau">
   <div class="wrap">
     <p><strong>Open every lunchtime, 12:00 – 2:45 pm</strong><br><span class="petit">Closed on 25 December</span></p>
-    <p>Booking strongly recommended <span class="sep">·</span> <span style="white-space:nowrap">+596 696 93 94 31</span></p>
+    <p>Booking strongly recommended <span class="sep">·</span> <a href="tel:+596696939431" style="color:inherit;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:3px">+596 696 93 94 31</a></p>
   </div>
 </div>
 
@@ -1000,5 +1003,6 @@ section[id]{scroll-margin-top:110px}
 })();
 </script>
 
+<script>(function(){if(window.matchMedia&&window.matchMedia('(max-width:760px)').matches){[].forEach.call(document.querySelectorAll('a.to-tel'),function(a){a.setAttribute('href','tel:+596696939431')})}})();</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "10aa08864abb42d9bb078ebe44bb284d"}'></script><!-- End Cloudflare Web Analytics -->
 </html>
